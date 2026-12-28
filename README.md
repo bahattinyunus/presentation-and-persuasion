@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# Sunum ve İkna Sanatı (`sunum-ve-ikna-sanati`)
 
 > **🌐 Canlı İnteraktif Eğitim Akademisi:** [https://sunum-ve-ikna-sanati.netlify.app](https://sunum-ve-ikna-sanati.netlify.app) *(8 Modül · 39 Ders · 100 Puanlık Rubrik · Prova Kronometresi · İkna Pusulası · 10 Soruluk Bilgi Sınavı)*
